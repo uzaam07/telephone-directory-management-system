@@ -150,9 +150,10 @@ Through this project, I gained hands-on experience with:
 ---
 
 ## 👨‍💻 Author
-```text
-👤 Uzaam Shaad K
-📧 uzaamshaad6@gmail.com
-📱 8248878884
-🌍 Banglore, India
-```
+
+- **Name:** Uzaam Shaad K
+- **GitHub:** [uzaam07](https://github.com/uzaam07)
+- **Portfolio:** [uzaam07.github.io](https://uzaam07.github.io/Portfolio/)
+- **LinkedIn:** [linkedin.com/in/uzaamshaad](https://linkedin.com/in/uzaamshaad)
+
+---
